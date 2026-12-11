@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>首頁 | miel PATISSERIE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-label="主選單">
+    <div class="drawer-head">
+      <div class="logo"><span class="brand">miel</span><small>PATISSERIE</small></div>
+      <button class="close-btn" id="closeBtn" aria-label="關閉選單">×</button>
+    </div>
+    <nav>
+      <a href="new-arrivals.html"><span class="zh">新品上市</span><span class="en">NEW IN</span></a>
+      <a href="best-sellers.html"><span class="zh">人氣熱銷</span><span class="en">BEST SELLERS</span></a>
+      <a href="all-items.html"><span class="zh">所有甜點</span><span class="en">ALL ITEMS</span></a>
+      <a href="news.html"><span class="zh">最新消息</span><span class="en">NEWS</span></a>
+      <a href="stores.html"><span class="zh">門市資訊</span><span class="en">STORES</span></a>
+      <a href="#"><span class="zh">會員登入 / 註冊</span><span class="en">SIGN IN / REGISTER</span></a>
+    </nav>
+  </aside>
+
+  <header class="header">
+    <button class="menu-btn" id="menuBtn" aria-label="開啟選單" aria-controls="drawer" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#4A3426" stroke-width="1.6" stroke-linecap="round">
+        <line x1="2" y1="6" x2="22" y2="6"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="18" x2="22" y2="18"/>
+      </svg>
+    </button>
+    <a href="index.html" class="logo"><span class="brand">miel</span><small>PATISSERIE</small></a>
+    <div class="header-icons">
+      <a href="#" aria-label="會員登入"><img src="image/member.png" alt="會員"></a>
+      <a href="#" aria-label="購物車"><img src="image/cart.png" alt="購物車"></a>
+    </div>
+  </header>
+
+<main>
+  <!-- 首頁滿版輪播 -->
+  <section class="fhero" aria-label="主打甜點輪播">
+
+    <div class="fh-slide is-active">
+      <img src="image/01_海鹽巧克力肉桂捲.jpg" alt="海鹽巧克力肉桂捲">
+      <div class="fh-text">
+        <div class="fh-kicker">招牌新品</div>
+        <h2 class="fh-title">海鹽巧克力肉桂捲</h2>
+        <p class="fh-sub">鹹甜交織，層層香軟</p>
+      </div>
+    </div>
+
+    <div class="fh-slide">
+      <img src="image/09_抹茶布朗尼.jpg" alt="抹茶布朗尼">
+      <div class="fh-text">
+        <div class="fh-kicker">抹茶系列</div>
+        <h2 class="fh-title">抹茶布朗尼</h2>
+        <p class="fh-sub">濃郁抹茶香，口感細緻綿密</p>
+      </div>
+    </div>
+
+    <div class="fh-slide">
+      <img src="image/11_原味布朗尼.jpg" alt="原味布朗尼">
+      <div class="fh-text">
+        <div class="fh-kicker">經典濃郁</div>
+        <h2 class="fh-title">原味布朗尼</h2>
+        <p class="fh-sub">醇厚可可香氣，濕潤紮實的經典滋味</p>
+      </div>
+    </div>
+
+    <div class="fh-slide">
+      <img src="image/03_抹茶腰果白巧克力餅乾.jpg" alt="抹茶腰果白巧克力餅乾">
+      <div class="fh-text">
+        <div class="fh-kicker">人氣餅乾</div>
+        <h2 class="fh-title">抹茶腰果白巧克力餅乾</h2>
+        <p class="fh-sub">微苦抹茶搭配香脆腰果與奶香白巧</p>
+      </div>
+    </div>
+
+    <div class="fh-slide">
+      <img src="image/06_紅絲絨棉花糖餅乾.jpg" alt="紅絲絨棉花糖餅乾">
+      <div class="fh-text">
+        <div class="fh-kicker">夢幻限定</div>
+        <h2 class="fh-title">紅絲絨棉花糖餅乾</h2>
+        <p class="fh-sub">絲絨可可餅體包裹牽絲棉花糖，甜蜜加倍</p>
+      </div>
+    </div>
+
+    <button class="fh-arrow fh-prev" aria-label="上一張">‹</button>
+    <button class="fh-arrow fh-next" aria-label="下一張">›</button>
+
+    <div class="fh-dots">
+      <button class="active" aria-label="第 1 張"></button>
+      <button aria-label="第 2 張"></button>
+      <button aria-label="第 3 張"></button>
+      <button aria-label="第 4 張"></button>
+      <button aria-label="第 5 張"></button>
+    </div>
+  </section>
+
+  <section class="split">
+    <div class="split-text">
+      <div class="en">COOKIES &amp; SCONES</div>
+      <h3>每日現烤的餅乾與司康</h3>
+      <p>選用天然奶油與精選食材，以手工慢烤留住香氣。</p>
+      <p>從經典巧克力到季節限定口味，總有一款適合你的午茶時光。</p>
+    </div>
+    <div class="split-img"><img src="image/08_海鹽夏威夷豆餅乾.jpg" alt="海鹽夏威夷豆餅乾"></div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title"><span class="en">BEST SELLERS</span>人氣熱銷</h2>
+  </section>
+  <div class="products">
+  <article class="product">
+    <div class="media"><img src="image/04_海鹽焦糖肉桂捲.jpg" alt="海鹽焦糖肉桂捲" loading="lazy"></div>
+    <h3 class="name">海鹽焦糖肉桂捲</h3>
+    <p class="price">NT$ 80</p>
+  </article>
+  <article class="product">
+    <div class="media"><img src="image/11_原味布朗尼.jpg" alt="原味布朗尼" loading="lazy"></div>
+    <h3 class="name">原味布朗尼</h3>
+    <p class="price">NT$ 120</p>
+  </article>
+  <article class="product">
+    <div class="media"><img src="image/03_抹茶腰果白巧克力餅乾.jpg" alt="抹茶腰果白巧克力餅乾" loading="lazy"></div>
+    <h3 class="name">抹茶腰果白巧克力餅乾</h3>
+    <p class="price">NT$ 40</p>
+  </article>
+  <article class="product">
+    <div class="media"><img src="image/06_紅絲絨棉花糖餅乾.jpg" alt="紅絲絨棉花糖餅乾" loading="lazy"></div>
+    <h3 class="name">紅絲絨棉花糖餅乾</h3>
+    <p class="price">NT$ 45</p>
+  </article>
+  <article class="product">
+    <div class="media"><img src="image/11_起司司康.jpg" alt="起司司康" loading="lazy"></div>
+    <h3 class="name">起司司康</h3>
+    <p class="price">NT$ 40</p>
+  </article>
+  <article class="product">
+    <div class="media"><img src="image/08_檸檬蛋糕.jpg" alt="檸檬蛋糕" loading="lazy"></div>
+    <h3 class="name">檸檬蛋糕</h3>
+    <p class="price">NT$ 120</p>
+  </article>
+</div>
+</main>
+
+  <footer class="footer">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>聯絡我們</h4>
+        <ul><li>hello@miel.com.tw</li><li>0800-000-000</li><li>週一至週五 09:30–18:00</li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>追蹤我們</h4>
+        <ul><li><a href="https://www.instagram.com/shih.hsin.u/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/ShihHsinU/?locale=zh_TW" target="_blank" rel="noopener">Facebook</a></li></ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="miel-db.js"></script>
+  <script src="script.js"></script>
+  <script src="cart.js"></script>
+
+  <!-- 首頁輪播 controller -->
+  <script>
+    (function () {
+      var slides = document.querySelectorAll('.fh-slide');
+      var dots = document.querySelectorAll('.fh-dots button');
+      var prev = document.querySelector('.fh-prev');
+      var next = document.querySelector('.fh-next');
+      var hero = document.querySelector('.fhero');
+      var current = 0;
+
+      function go(n) {
+        slides[current].classList.remove('is-active');
+        dots[current].classList.remove('active');
+        current = (n + slides.length) % slides.length;
+        slides[current].classList.add('is-active');
+        dots[current].classList.add('active');
+      }
+
+      prev.addEventListener('click', function () { go(current - 1); });
+      next.addEventListener('click', function () { go(current + 1); });
+      dots.forEach(function (dot, idx) {
+        dot.addEventListener('click', function () { go(idx); });
+      });
+
+      // 手機左右滑動切換
+      var startX = null;
+      hero.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; }, { passive: true });
+      hero.addEventListener('touchend', function (e) {
+        if (startX === null) return;
+        var dx = e.changedTouches[0].clientX - startX;
+        if (Math.abs(dx) > 40) go(dx < 0 ? current + 1 : current - 1);
+        startX = null;
+      });
+    })();
+  </script>
+</body>
+</html>
